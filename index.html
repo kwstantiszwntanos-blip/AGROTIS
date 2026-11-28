@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#285C3B">
+
+<title>AGROTIS | Γεωπονικός Βοηθός</title>
+
+<style>
+:root {
+    --green: #285C3B;
+    --light-green: #E8F0E9;
+    --background: #F5F7F4;
+    --text: #26352B;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+header {
+    background: var(--green);
+    color: white;
+    padding: 28px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+main {
+    max-width: 650px;
+    margin: auto;
+    padding: 20px;
+}
+
+.welcome {
+    margin-bottom: 22px;
+}
+
+.welcome h2 {
+    font-size: 21px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: var(--green);
+    font-size: 19px;
+}
+
+button {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 10px;
+    background: var(--green);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button.secondary {
+    background: var(--light-green);
+    color: var(--green);
+}
+
+button:active {
+    opacity: 0.8;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0 14px;
+    border: 1px solid #CCC;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+}
+
+.result {
+    background: var(--light-green);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.back {
+    background: #64746A;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AGROTIS</h1>
+    <p>Ο προσωπικός σου γεωπονικός βοηθός</p>
+</header>
+
+<main>
+
+<div id="home" class="section active">
+
+    <div class="welcome">
+        <h2>Καλώς ήρθες στο AGROTIS</h2>
+        <p>Επιστημονική υποστήριξη για την καλλιέργειά σου.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌿 Φυλλοδιαγνωστική</h3>
+        <p>Αξιολόγηση θρεπτικής κατάστασης της ελιάς.</p>
+        <button onclick="showSection('leaf')">
+            Θερινή φυλλοδιαγνωστική ελιάς
+        </button>
+    </div>
+
+    <div class="card">
+        <h3>🌱 Υπολογισμός λίπανσης</h3>
+        <p>Εργαλεία υποστήριξης θρέψης καλλιεργειών.</p>
+        <button onclick="showSection('fertilizer')">
+            Άνοιγμα υπολογιστή λίπανσης
+        </button>
+    </div>
+
+    <div class="card">
+        <h3>📅 Ημερολόγιο ψεκασμών</h3>
+        <p>Υπολογισμός ημερών αναμονής πριν τη συγκομιδή.</p>
+        <button onclick="showSection('phi')">
+
+            Άνοιγμα ημερολογίου
