@@ -1,1 +1,227 @@
-
+{
+  "metadata": {
+    "id": "olive_leaf_diagnostics_v1",
+    "version": "1.0",
+    "crop": "Olea europaea",
+    "crop_el": "Ελιά",
+    "variety": "Koroneiki",
+    "diagnostic_type": "summer_leaf_analysis",
+    "diagnostic_type_el": "Θερινή φυλλοδιαγνωστική",
+    "sampling_month": 7,
+    "hemisphere": "Northern",
+    "basis": "dry_matter",
+    "basis_el": "Ξηρό βάρος",
+    "language": "el",
+    "status": "provisional_scientific_dataset",
+    "description": "Πρώτη έκδοση δεδομένων αναφοράς για τη θερινή φυλλοδιαγνωστική της ελιάς.",
+    "limitations": [
+      "Οι τιμές αποτελούν διεθνείς βιβλιογραφικές αναφορές και όχι επικυρωμένα ελληνικά διαγνωστικά όρια.",
+      "Η ερμηνεία επηρεάζεται από την ποικιλία, την ηλικία των φύλλων, την περιοχή, την άρδευση και τις καλλιεργητικές συνθήκες.",
+      "Δεν πρέπει να προτείνονται λιπαντικές εφαρμογές αποκλειστικά από μία μεμονωμένη τιμή."
+    ]
+  },
+  "sampling": {
+    "period": "Ιούλιος",
+    "leaf_position": "Πλήρως ανεπτυγμένα φύλλα από τη μέση του βλαστού της τρέχουσας βλαστικής περιόδου.",
+    "sample_size": {
+      "minimum_leaves": null,
+      "maximum_leaves": null,
+      "recommended_reference": "Ακολουθούνται οι οδηγίες του εργαστηρίου αναλύσεων."
+    },
+    "tree_selection": "Επιλέγονται αντιπροσωπευτικά, υγιή δέντρα ομοιόμορφου αγροτεμαχίου.",
+    "distribution": "Η συλλογή γίνεται από διαφορετικά σημεία και αντιπροσωπευτικά δέντρα του αγροτεμαχίου.",
+    "restrictions": [
+      "Αποφεύγονται φύλλα με εμφανείς προσβολές ή μηχανικές ζημιές.",
+      "Αποφεύγονται φύλλα με υπολείμματα διαφυλλικών ψεκασμών.",
+      "Ιδιαίτερη προσοχή απαιτείται σε χαλκούχους ψεκασμούς και εφαρμογές βορίου.",
+      "Το δείγμα πρέπει να ακολουθεί τις οδηγίες συντήρησης και αποστολής του εργαστηρίου."
+    ]
+  },
+  "nutrients": [
+    {
+      "id": "N",
+      "name_el": "Άζωτο",
+      "unit": "%",
+      "deficient_below": 1.4,
+      "adequate_min": 1.5,
+      "adequate_max": 2.0,
+      "toxic_above": null,
+      "documentation": "partial",
+      "transition_zone": [1.4, 1.5],
+      "description": "Σημαντικό για τη βλαστική ανάπτυξη και τη σύνθεση πρωτεϊνών."
+    },
+    {
+      "id": "P",
+      "name_el": "Φώσφορος",
+      "unit": "%",
+      "deficient_below": 0.05,
+      "adequate_min": 0.1,
+      "adequate_max": 0.3,
+      "toxic_above": null,
+      "documentation": "partial",
+      "transition_zone": [0.05, 0.1],
+      "description": "Συμμετέχει στον ενεργειακό μεταβολισμό και στην ανάπτυξη."
+    },
+    {
+      "id": "K",
+      "name_el": "Κάλιο",
+      "unit": "%",
+      "deficient_below": 0.4,
+      "adequate_min": 0.8,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "partial",
+      "transition_zone": [0.4, 0.8],
+      "description": "Συμβάλλει στη ρύθμιση του υδατικού ισοζυγίου και στην ανάπτυξη των καρπών."
+    },
+    {
+      "id": "Ca",
+      "name_el": "Ασβέστιο",
+      "unit": "%",
+      "deficient_below": 0.3,
+      "adequate_min": 1.0,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "partial",
+      "transition_zone": [0.3, 1.0],
+      "description": "Συμβάλλει στη δομή των κυτταρικών τοιχωμάτων."
+    },
+    {
+      "id": "Mg",
+      "name_el": "Μαγνήσιο",
+      "unit": "%",
+      "deficient_below": 0.08,
+      "adequate_min": 0.1,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "partial",
+      "transition_zone": [0.08, 0.1],
+      "description": "Κεντρικό στοιχείο του μορίου της χλωροφύλλης."
+    },
+    {
+      "id": "S",
+      "name_el": "Θείο",
+      "unit": "%",
+      "deficient_below": null,
+      "adequate_min": null,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "not_established",
+      "description": "Συμμετέχει στη σύνθεση αμινοξέων και πρωτεϊνών."
+    },
+    {
+      "id": "Fe",
+      "name_el": "Σίδηρος",
+      "unit": "mg/kg",
+      "deficient_below": null,
+      "adequate_min": null,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "not_established",
+      "description": "Συμμετέχει σε σημαντικές ενζυμικές και μεταβολικές διεργασίες."
+    },
+    {
+      "id": "Mn",
+      "name_el": "Μαγγάνιο",
+      "unit": "mg/kg",
+      "deficient_below": null,
+      "adequate_min": 20,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "partial",
+      "description": "Συμμετέχει στη φωτοσύνθεση και στην ενζυμική λειτουργία."
+    },
+    {
+      "id": "Zn",
+      "name_el": "Ψευδάργυρος",
+      "unit": "mg/kg",
+      "deficient_below": null,
+      "adequate_min": 10,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "partial",
+      "description": "Συμμετέχει στη λειτουργία ενζύμων και στη ρύθμιση της ανάπτυξης."
+    },
+    {
+      "id": "Cu",
+      "name_el": "Χαλκός",
+      "unit": "mg/kg",
+      "deficient_below": null,
+      "adequate_min": 4,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "partial",
+      "description": "Συμμετέχει σε ενζυμικές και οξειδοαναγωγικές διεργασίες. Οι χαλκούχοι ψεκασμοί μπορούν να επηρεάσουν τη μέτρηση."
+    },
+    {
+      "id": "B",
+      "name_el": "Βόριο",
+      "unit": "mg/kg",
+      "deficient_below": 14,
+      "adequate_min": 19,
+      "adequate_max": 150,
+      "toxic_above": 185,
+      "documentation": "partial",
+      "transition_zone": [14, 19],
+      "description": "Σημαντικό για την ανάπτυξη των ιστών και την αναπαραγωγική λειτουργία."
+    },
+    {
+      "id": "Mo",
+      "name_el": "Μολυβδαίνιο",
+      "unit": "mg/kg",
+      "deficient_below": null,
+      "adequate_min": null,
+      "adequate_max": null,
+      "toxic_above": null,
+      "documentation": "not_established",
+      "description": "Συμμετέχει στη λειτουργία ενζύμων του μεταβολισμού του αζώτου."
+    },
+    {
+      "id": "Na",
+      "name_el": "Νάτριο",
+      "unit": "%",
+      "deficient_below": null,
+      "adequate_min": null,
+      "adequate_max": null,
+      "toxic_above": 0.2,
+      "documentation": "partial",
+      "description": "Η αυξημένη συγκέντρωση μπορεί να σχετίζεται με αλατότητα."
+    },
+    {
+      "id": "Cl",
+      "name_el": "Χλώριο",
+      "unit": "%",
+      "deficient_below": null,
+      "adequate_min": null,
+      "adequate_max": null,
+      "toxic_above": 0.5,
+      "documentation": "partial",
+      "description": "Η αυξημένη συγκέντρωση μπορεί να σχετίζεται με τοξικότητα χλωρίου."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fernandez_escobar_2019",
+      "title": "Olive Nutritional Status and Tolerance to Biotic and Abiotic Stresses",
+      "author": "Fernández-Escobar, R.",
+      "year": 2019,
+      "journal": "Frontiers in Plant Science",
+      "doi": "10.3389/fpls.2019.01151",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769400/"
+    },
+    {
+      "id": "cdfa_olives",
+      "title": "Olive Fertilization Guidelines",
+      "publisher": "California Department of Food and Agriculture",
+      "url": "https://www.cdfa.ca.gov/is/ffldrs/frep/FertilizationGuidelines/Olives.html"
+    }
+  ],
+  "evaluation_rules": {
+    "unknown_threshold_behavior": "do_not_classify",
+    "partial_threshold_behavior": "show_reference_without_definitive_diagnosis",
+    "transition_zone_behavior": "show_as_borderline",
+    "missing_value_behavior": "do_not_evaluate",
+    "fertilizer_recommendation": false,
+    "display_warning": "Η αξιολόγηση είναι ενδεικτική και δεν αντικαθιστά την ερμηνεία πλήρους εργαστηριακής ανάλυσης από γεωπόνο."
+  }
+}
